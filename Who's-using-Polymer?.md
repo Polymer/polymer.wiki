@@ -1,0 +1,22 @@
+Some things (we're aware of) using Polymer:
+
+## Sites
+
+- Polymer's site: [polymer-project.org](http://www.polymer-project.org)
+- Chrome Feature Dashboard - [chromestatus.com](http://chromestatus.com)
+- [Chrome Performance Dashboard](https://chromeperf.appspot.com/report)
+- [Google Zeitgeist 3D Globe](http://zeitgeist-globe.appspot.com/)
+- Salesforce ([video](http://www.youtube.com/watch?v=8cduPbkLvbI&t=42m04s))
+  - https://github.com/ForceDotComLabs/mobile-ui-elements/
+- https://vineline.co/
+
+## Using the polyfills
+
+- [Polymer.dart](https://www.dartlang.org/polymer-dart/)
+- Mozilla's [Brick](http://mozilla.github.io/brick/) project
+
+## Other Libraries / Demos
+
+- three.js viewer - https://github.com/kaosat-dev/polymer-threejs
+- Box, pixel.js, `<canvas>` = http://forresto.github.io/polymer-pixi-box2d/index.html
+- [Quetzal] - https://github.com/JanMiksovsky/quetzal
