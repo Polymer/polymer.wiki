@@ -19,4 +19,5 @@ Some things (we're aware of) using Polymer:
 
 - three.js viewer - https://github.com/kaosat-dev/polymer-threejs
 - Box, pixel.js, `<canvas>` = http://forresto.github.io/polymer-pixi-box2d/index.html
-- [Quetzal] - https://github.com/JanMiksovsky/quetzal
+- [Quetzal](https://github.com/JanMiksovsky/quetzal) - ui lib
+- [RTC.ico](https://github.com/bevry/interconnect/wiki/Polymer) - Web RTC lib
