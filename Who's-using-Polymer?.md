@@ -9,6 +9,7 @@ Some things (we're aware of) using Polymer:
 - Salesforce ([video](http://www.youtube.com/watch?v=8cduPbkLvbI&t=42m04s))
   - https://github.com/ForceDotComLabs/mobile-ui-elements/
 - https://vineline.co/
+- http://maklesoft.github.io/padlock/ [[github](https://github.com/maklesoft/padlock)]
 
 ## Using the polyfills
 
