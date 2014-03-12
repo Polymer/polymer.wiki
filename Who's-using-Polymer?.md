@@ -22,3 +22,4 @@ Some things (we're aware of) using Polymer:
 - Box, pixel.js, `<canvas>` = http://forresto.github.io/polymer-pixi-box2d/index.html
 - [Quetzal](https://github.com/JanMiksovsky/quetzal) - ui lib
 - [RTC.ico](https://github.com/bevry/interconnect/wiki/Polymer) - Web RTC lib
+- [PwrSlide](http://wcvd.me/PwrSlide/) - HTML5 slide deck written using Polymer
