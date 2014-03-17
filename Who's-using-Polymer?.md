@@ -23,3 +23,4 @@ Some things (we're aware of) using Polymer:
 - [Quetzal](https://github.com/JanMiksovsky/quetzal) - ui lib
 - [RTC.ico](https://github.com/bevry/interconnect/wiki/Polymer) - Web RTC lib
 - [PwrSlide](http://wcvd.me/PwrSlide/) - HTML5 slide deck that allows you to author slides with components
+- Mozilla [App Maker](https://appmaker.mozillalabs.com/) - tool for building mobile web apps
