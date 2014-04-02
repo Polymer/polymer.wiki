@@ -15,6 +15,7 @@ Some things (we're aware of) using Polymer:
 
 - [Polymer.dart](https://www.dartlang.org/polymer-dart/)
 - Mozilla's [Brick](http://mozilla.github.io/brick/) project
+- [Bosonic](http://bosonic.github.io/) - web components lib
 
 ## Other Libraries / Demos
 
