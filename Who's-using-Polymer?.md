@@ -26,3 +26,8 @@ Some things (we're aware of) using Polymer:
 - [PwrSlide](http://wcvd.me/PwrSlide/) - HTML5 slide deck that allows you to author slides with components
 - Mozilla [Appmaker](https://appmaker.mozillalabs.com/) - tool for building/sharing/forking mobile web apps without code or design experience
 - [noflo Polymer](https://github.com/noflo/noflo-polymer)
+
+## Apps
+
+- Chrome OS keyboard - [source](https://code.google.com/p/chromium/codesearch#chromium/src/ui/keyboard/resources/elements/&q=polymer%20keyboard&sq=package:chromium&type=cs)
+- Chrome OS audio player in the filemanager - [source](https://code.google.com/p/chromium/codesearch#chromium/src/chrome/browser/resources/file_manager/audio_player/&sq=package:chromium&type=cs)
