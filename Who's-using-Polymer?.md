@@ -11,6 +11,7 @@ Some things (we're aware of) using Polymer:
 - https://vineline.co/
 - http://maklesoft.github.io/padlock/ [[github](https://github.com/maklesoft/padlock)]
 - https://api.dartlang.org/apidocs/channels/stable/dartdoc-viewer/home
+- Github: https://twitter.com/ebidel/status/464102546114506752
 
 ## Using the polyfills
 
