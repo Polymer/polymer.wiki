@@ -6,3 +6,4 @@ A list of third-party polymer elements.
 * [`<highlight-code>`](https://github.com/deepak1556/highlighter-element) by [deepak1556](/deepak1556) - code highlighter
 * [`<shape-shifter>`](http://maklesoft.github.io/shape-shifter/) - http://maklesoft.github.io/shape-shifter/
 * [`<x-barcode>`](http://girliemac.com/x-barcode/)
+* [`<x-meme>`](http://karan.github.io/x-meme/)
