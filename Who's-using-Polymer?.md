@@ -28,6 +28,7 @@ Some things (we're aware of) using Polymer:
 - [PwrSlide](http://wcvd.me/PwrSlide/) - HTML5 slide deck that allows you to author slides with components
 - Mozilla [Appmaker](https://appmaker.mozillalabs.com/) - tool for building/sharing/forking mobile web apps without code or design experience
 - [noflo Polymer](https://github.com/noflo/noflo-polymer)
+- Firefox OS [gaia](https://github.com/mozilla-b2g/gaia)
 
 ## Apps
 
