@@ -7,3 +7,4 @@ A list of third-party polymer elements.
 * [`<shape-shifter>`](http://maklesoft.github.io/shape-shifter/) - http://maklesoft.github.io/shape-shifter/
 * [`<x-barcode>`](http://girliemac.com/x-barcode/)
 * [`<x-meme>`](http://karan.github.io/x-meme/) by [karan](/karan)
+* [`<sc-embed>`](http://karan.github.io/sc-embed/) by [karan](/karan)
