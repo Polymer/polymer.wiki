@@ -8,3 +8,5 @@ A list of third-party polymer elements.
 * [`<x-barcode>`](http://girliemac.com/x-barcode/)
 * [`<x-meme>`](http://karan.github.io/x-meme/) by [karan](/karan)
 * [`<sc-embed>`](http://karan.github.io/sc-embed/) by [karan](/karan)
+* [`<file-input>`](http://garstasio.github.io/file-input/components/file-input/)
+* [`<ajax-form>`](http://garstasio.github.io/ajax-form/components/ajax-form/)
