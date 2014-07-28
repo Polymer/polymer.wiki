@@ -18,6 +18,7 @@ Some things (we're aware of) using Polymer:
 - [Polymer.dart](https://www.dartlang.org/polymer-dart/)
 - Mozilla's [Brick](http://mozilla.github.io/brick/) project
 - [Bosonic](http://bosonic.github.io/) - web components lib
+- Github
 
 ## Other Libraries / Demos
 
@@ -29,6 +30,7 @@ Some things (we're aware of) using Polymer:
 - Mozilla [Appmaker](https://appmaker.mozillalabs.com/) - tool for building/sharing/forking mobile web apps without code or design experience
 - [noflo Polymer](https://github.com/noflo/noflo-polymer)
 - Firefox OS [gaia](https://github.com/mozilla-b2g/gaia)
+- Polymer Paper Rails - https://github.com/alchapone/polymer-paper-rails
 
 ## Apps
 
