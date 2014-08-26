@@ -34,5 +34,6 @@ Some things (we're aware of) using Polymer:
 
 ## Apps
 
+- HomeSlice - [iOS](https://itunes.apple.com/us/app/homeslice/id705613904), [Android](https://play.google.com/store/apps/details?id=com.homesliceapp)
 - Chrome OS keyboard - [source](https://code.google.com/p/chromium/codesearch#chromium/src/ui/keyboard/resources/elements/&q=polymer%20keyboard&sq=package:chromium&type=cs)
 - Chrome OS audio player in the filemanager - [source](https://code.google.com/p/chromium/codesearch#chromium/src/chrome/browser/resources/file_manager/audio_player/&sq=package:chromium&type=cs)
