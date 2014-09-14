@@ -2,16 +2,16 @@ Some things (we're aware of) using Polymer:
 
 ## Sites
 
+- Salesforce ([video](http://www.youtube.com/watch?v=8cduPbkLvbI&t=42m04s))
+  - https://github.com/ForceDotComLabs/mobile-ui-elements/
+- Github: https://twitter.com/ebidel/status/464102546114506752
 - Polymer's site: [polymer-project.org](http://www.polymer-project.org)
 - Chrome Feature Dashboard - [chromestatus.com](http://chromestatus.com)
 - [Chrome Performance Dashboard](https://chromeperf.appspot.com/report)
 - [Google Zeitgeist 3D Globe](http://zeitgeist-globe.appspot.com/)
-- Salesforce ([video](http://www.youtube.com/watch?v=8cduPbkLvbI&t=42m04s))
-  - https://github.com/ForceDotComLabs/mobile-ui-elements/
 - https://vineline.co/
 - http://maklesoft.github.io/padlock/ [[github](https://github.com/maklesoft/padlock)]
 - https://api.dartlang.org/apidocs/channels/stable/dartdoc-viewer/home
-- Github: https://twitter.com/ebidel/status/464102546114506752
 
 ## Using the polyfills
 
