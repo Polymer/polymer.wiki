@@ -5,6 +5,7 @@ Some things (we're aware of) using Polymer:
 - Salesforce ([video](http://www.youtube.com/watch?v=8cduPbkLvbI&t=42m04s))
   - https://github.com/ForceDotComLabs/mobile-ui-elements/
 - Github: https://twitter.com/ebidel/status/464102546114506752
+- Futurice: http://blog.futurice.com/how-we-use-polymer-to-make-sales-transparent ([demo](http://super-demo.herokuapp.com/))
 - Polymer's site: [polymer-project.org](http://www.polymer-project.org)
 - Chrome Feature Dashboard - [chromestatus.com](http://chromestatus.com)
 - [Chrome Performance Dashboard](https://chromeperf.appspot.com/report)
