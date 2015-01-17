@@ -15,6 +15,7 @@ Some things (we're aware of) using Polymer:
 - https://api.dartlang.org/apidocs/channels/stable/dartdoc-viewer/home
 - Beta Signup landing page built with Polymer saves emails to firebase.com and madmime.com audience. See at http://actionplanr.com/beta-signup/index.html. Get open source code at https://github.com/chuckh/Beta-Signup-App.
 - Kontest Social Marketing platform : http://kontestapp.com/applications
+- BlueMesh: Event driven visualization of software architecture  [bluemesh.com](https://bluemesh.com)
 
 ## Using the polyfills
 
