@@ -10,7 +10,6 @@ Some things (we're aware of) using Polymer:
 - Chrome Feature Dashboard - [chromestatus.com](http://chromestatus.com)
 - [Chrome Performance Dashboard](https://chromeperf.appspot.com/report)
 - [Google Zeitgeist 3D Globe](http://zeitgeist-globe.appspot.com/)
-- https://vineline.co/
 - http://maklesoft.github.io/padlock/ [[github](https://github.com/maklesoft/padlock)]
 - https://api.dartlang.org/apidocs/channels/stable/dartdoc-viewer/home
 - Beta Signup landing page built with Polymer saves emails to firebase.com and madmime.com audience. See at http://actionplanr.com/beta-signup/index.html. Get open source code at https://github.com/chuckh/Beta-Signup-App.
