@@ -34,6 +34,7 @@ Some things (we're aware of) using Polymer:
 - [noflo Polymer](https://github.com/noflo/noflo-polymer)
 - Firefox OS [gaia](https://github.com/mozilla-b2g/gaia)
 - Polymer Paper Rails - https://github.com/alchapone/polymer-paper-rails
+- Polymer Dashboard - https://github.com/bstavroulakis/polymer-dashboard
 
 ## Apps
 
