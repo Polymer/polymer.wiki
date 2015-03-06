@@ -15,6 +15,7 @@ Some things (we're aware of) using Polymer:
 - Beta Signup landing page built with Polymer saves emails to firebase.com and madmime.com audience. See at http://actionplanr.com/beta-signup/index.html. Get open source code at https://github.com/chuckh/Beta-Signup-App.
 - Kontest Social Marketing platform : http://kontestapp.com/applications
 - BlueMesh: Event driven visualization of software architecture  [bluemesh.com](https://bluemesh.com)
+- Kune: a free/open source distributed social network [kune.cc](http://kune.cc). Frontend based in polymer + gwt. [Source code](https://github.com/comunes/kune).
 
 ## Using the polyfills
 
