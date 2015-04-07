@@ -16,11 +16,12 @@ Some things (we're aware of) using Polymer:
 - Kontest Social Marketing platform : http://kontestapp.com/applications
 - BlueMesh: Event driven visualization of software architecture  [bluemesh.com](https://bluemesh.com)
 - Kune: a free/open source distributed social network [kune.cc](http://kune.cc). Frontend based in polymer + gwt. [Source code](https://github.com/comunes/kune).
-- [Google Santa Tracker](santatracker.google.com)
+- [Google I/O 2014 codelabs](https://io2014codelabs.appspot.com/static/index.html)
+- [Google Santa Tracker 2015](santatracker.google.com)
 - [Google I/O 2015 web app](https://events.google.com/io2015/)
 - [Chrome experiments](https://www.chromeexperiments.com)
 - [Divshot](https://divshot.com/)
-- Newscorp
+- News Corp
 
 ## Using the polyfills
 
@@ -48,3 +49,4 @@ Some things (we're aware of) using Polymer:
 - SONETIN - [iOS](https://itunes.apple.com/WebObjects/MZStore.woa/wa/viewSoftware?id=954165045), [Android](https://play.google.com/store/apps/details?id=com.sonetin), [Mac](https://www.sonetin.com/en/#download)
 - Chrome OS keyboard - [source](https://code.google.com/p/chromium/codesearch#chromium/src/ui/keyboard/resources/elements/&q=polymer%20keyboard&sq=package:chromium&type=cs)
 - Chrome OS audio player in the filemanager - [source](https://code.google.com/p/chromium/codesearch#chromium/src/chrome/browser/resources/file_manager/audio_player/&sq=package:chromium&type=cs)
+- [Chrome Dev Editor](https://chrome.google.com/webstore/detail/chrome-dev-editor-develop/pnoffddplpippgcfjdhbmhkofpnaalpg?hl=en)
