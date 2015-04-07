@@ -16,6 +16,11 @@ Some things (we're aware of) using Polymer:
 - Kontest Social Marketing platform : http://kontestapp.com/applications
 - BlueMesh: Event driven visualization of software architecture  [bluemesh.com](https://bluemesh.com)
 - Kune: a free/open source distributed social network [kune.cc](http://kune.cc). Frontend based in polymer + gwt. [Source code](https://github.com/comunes/kune).
+- [Google Santa Tracker](santatracker.google.com)
+- [Google I/O 2015 web app](https://events.google.com/io2015/)
+- [Chrome experiments](https://www.chromeexperiments.com)
+- [Divshot](https://divshot.com/)
+- Newscorp
 
 ## Using the polyfills
 
