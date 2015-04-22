@@ -43,6 +43,8 @@ Some things (we're aware of) using Polymer:
 - Firefox OS [gaia](https://github.com/mozilla-b2g/gaia)
 - Polymer Paper Rails - https://github.com/alchapone/polymer-paper-rails
 - Polymer Dashboard - https://github.com/bstavroulakis/polymer-dashboard
+- Strand - http://mediamath.github.io/strand/
+- Road to Polymer 0.8 dashboard - http://chuckh.github.io/road-to-polymer/
 
 ## Apps
 
