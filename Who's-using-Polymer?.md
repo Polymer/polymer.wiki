@@ -22,6 +22,7 @@ Some things (we're aware of) using Polymer:
 - [Chrome experiments](https://www.chromeexperiments.com)
 - [Divshot](https://divshot.com/)
 - News Corp
+- [Google Project Fi](https://fi.google.com/) - https://fi.google.com/
 
 ## Using the polyfills
 
