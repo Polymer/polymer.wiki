@@ -7,6 +7,7 @@ Some things (we're aware of) using Polymer:
 - Github: https://twitter.com/ebidel/status/464102546114506752
 - Futurice: http://blog.futurice.com/how-we-use-polymer-to-make-sales-transparent ([demo](http://super-demo.herokuapp.com/))
 - Polymer's site: [polymer-project.org](http://www.polymer-project.org)
+- Learn.Modern Developer: [Learn.Modern-Developer.com](https://learn.modern-developer.com/)
 - Chrome Feature Dashboard - [chromestatus.com](http://chromestatus.com)
 - [Chrome Performance Dashboard](https://chromeperf.appspot.com/report)
 - [Google Zeitgeist 3D Globe](http://zeitgeist-globe.appspot.com/)
