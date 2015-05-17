@@ -1,29 +1,36 @@
 Some things (we're aware of) using Polymer:
 
-## Sites
+## Google properties
+- New [Google Music](https://play.google.com/music/listen)
+- [Google Santa Tracker 2015](santatracker.google.com)
+- [Google I/O 2015 web app](https://events.google.com/io2015/)
+- [Google Project Fi](https://fi.google.com/) - https://fi.google.com/
+- [Chrome experiments](https://www.chromeexperiments.com)
+- [Google I/O 2014 codelabs](https://io2014codelabs.appspot.com/static/index.html)
+- [Google Zeitgeist 3D Globe](http://zeitgeist-globe.appspot.com/)
+- Polymer's site: [polymer-project.org](http://www.polymer-project.org)
 
+## Chrome team
+- Chrome Feature Dashboard - [chromestatus.com](http://chromestatus.com)
+- [Chrome Performance Dashboard](https://chromeperf.appspot.com/report)
+- Dart reference docs - https://api.dartlang.org/apidocs/channels/stable/dartdoc-viewer/home
+- Chrome OS keyboard - [source](https://code.google.com/p/chromium/codesearch#chromium/src/ui/keyboard/resources/elements/&q=polymer%20keyboard&sq=package:chromium&type=cs)
+- Chrome OS audio player in the filemanager - [source](https://code.google.com/p/chromium/codesearch#chromium/src/chrome/browser/resources/file_manager/audio_player/&sq=package:chromium&type=cs)
+- [Chrome Dev Editor](https://chrome.google.com/webstore/detail/chrome-dev-editor-develop/pnoffddplpippgcfjdhbmhkofpnaalpg?hl=en)
+
+## Sites/companies
 - Salesforce ([video](http://www.youtube.com/watch?v=8cduPbkLvbI&t=42m04s))
   - https://github.com/ForceDotComLabs/mobile-ui-elements/
 - Github: https://twitter.com/ebidel/status/464102546114506752
 - Futurice: http://blog.futurice.com/how-we-use-polymer-to-make-sales-transparent ([demo](http://super-demo.herokuapp.com/))
-- Polymer's site: [polymer-project.org](http://www.polymer-project.org)
 - Learn.Modern Developer: [Learn.Modern-Developer.com](https://learn.modern-developer.com/)
-- Chrome Feature Dashboard - [chromestatus.com](http://chromestatus.com)
-- [Chrome Performance Dashboard](https://chromeperf.appspot.com/report)
-- [Google Zeitgeist 3D Globe](http://zeitgeist-globe.appspot.com/)
 - http://maklesoft.github.io/padlock/ [[github](https://github.com/maklesoft/padlock)]
-- https://api.dartlang.org/apidocs/channels/stable/dartdoc-viewer/home
 - Beta Signup landing page built with Polymer saves emails to firebase.com and madmime.com audience. See at http://actionplanr.com/beta-signup/index.html. Get open source code at https://github.com/chuckh/Beta-Signup-App.
 - Kontest Social Marketing platform : http://kontestapp.com/applications
 - BlueMesh: Event driven visualization of software architecture  [bluemesh.com](https://bluemesh.com)
 - Kune: a free/open source distributed social network [kune.cc](http://kune.cc). Frontend based in polymer + gwt. [Source code](https://github.com/comunes/kune).
-- [Google I/O 2014 codelabs](https://io2014codelabs.appspot.com/static/index.html)
-- [Google Santa Tracker 2015](santatracker.google.com)
-- [Google I/O 2015 web app](https://events.google.com/io2015/)
-- [Chrome experiments](https://www.chromeexperiments.com)
 - [Divshot](https://divshot.com/)
 - News Corp
-- [Google Project Fi](https://fi.google.com/) - https://fi.google.com/
 
 ## Using the polyfills
 
@@ -51,6 +58,3 @@ Some things (we're aware of) using Polymer:
 
 - HomeSlice - [iOS](https://itunes.apple.com/us/app/homeslice/id705613904), [Android](https://play.google.com/store/apps/details?id=com.homesliceapp)
 - SONETIN - [iOS](https://itunes.apple.com/WebObjects/MZStore.woa/wa/viewSoftware?id=954165045), [Android](https://play.google.com/store/apps/details?id=com.sonetin), [Mac](https://www.sonetin.com/en/#download)
-- Chrome OS keyboard - [source](https://code.google.com/p/chromium/codesearch#chromium/src/ui/keyboard/resources/elements/&q=polymer%20keyboard&sq=package:chromium&type=cs)
-- Chrome OS audio player in the filemanager - [source](https://code.google.com/p/chromium/codesearch#chromium/src/chrome/browser/resources/file_manager/audio_player/&sq=package:chromium&type=cs)
-- [Chrome Dev Editor](https://chrome.google.com/webstore/detail/chrome-dev-editor-develop/pnoffddplpippgcfjdhbmhkofpnaalpg?hl=en)
