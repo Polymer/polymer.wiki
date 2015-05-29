@@ -1,3 +1,5 @@
+## Installation Instructions
+Using Polymer elements with AngularJS doesn't require to install **Polymer** directly. You can install individual Polymer elements only as documented [here](https://elements.polymer-project.org/guides/using-elements).
 ## paper-input
 `paper-input` element is using `paper-input-container` as it's base element. AngularJS uses `ng-model` directive to bind values to `input` control. To work with this, you will have to use `paper-input-container` like this as documented [here](https://elements.polymer-project.org/elements/paper-input?active=paper-input-container):
 
