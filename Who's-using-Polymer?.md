@@ -31,6 +31,7 @@ Some things (we're aware of) using Polymer:
 - Kune: a free/open source distributed social network [kune.cc](http://kune.cc). Frontend based in polymer + gwt. [Source code](https://github.com/comunes/kune).
 - [Divshot](https://divshot.com/)
 - News Corp
+- bitHound: Build remarkable software. [www.bithound.io](https://www.bithound.io)
 
 ## Using the polyfills
 
