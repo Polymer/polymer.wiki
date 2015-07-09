@@ -1,6 +1,7 @@
-Some things (we're aware of) using Polymer:
+Some things (we're aware of) using Polymer. Ping ebidel@ if you want to see your project listed here.
 
 ## Google properties
+
 - New [Google Music](https://play.google.com/music/listen)
 - [Google Santa Tracker 2015](santatracker.google.com)
 - [Google I/O 2015 web app](https://events.google.com/io2015/)
@@ -11,6 +12,7 @@ Some things (we're aware of) using Polymer:
 - Polymer's site: [polymer-project.org](http://www.polymer-project.org)
 
 ## Chrome team
+
 - Chrome Feature Dashboard - [chromestatus.com](http://chromestatus.com)
 - [Chrome Performance Dashboard](https://chromeperf.appspot.com/report)
 - Dart reference docs - https://api.dartlang.org/apidocs/channels/stable/dartdoc-viewer/home
@@ -19,6 +21,7 @@ Some things (we're aware of) using Polymer:
 - [Chrome Dev Editor](https://chrome.google.com/webstore/detail/chrome-dev-editor-develop/pnoffddplpippgcfjdhbmhkofpnaalpg?hl=en)
 
 ## Sites/companies
+
 - Salesforce ([video](http://www.youtube.com/watch?v=8cduPbkLvbI&t=42m04s))
   - https://github.com/ForceDotComLabs/mobile-ui-elements/
 - Github: https://twitter.com/ebidel/status/464102546114506752
@@ -40,23 +43,21 @@ Some things (we're aware of) using Polymer:
 - [Bosonic](http://bosonic.github.io/) - web components lib
 - Github
 
-## Other Libraries / Demos
+## Libraries
+
+- [Quetzal](https://github.com/JanMiksovsky/quetzal) - ui lib
+- [RTC.ico](https://github.com/bevry/interconnect/wiki/Polymer) - Web RTC lib
+- [Strand](http://mediamath.github.io/strand/)
+- [ExpandJS](http://expandjs.com/) - modular library with 80+ custom elements and 350+ utility functions
+- [noflo Polymer](https://github.com/noflo/noflo-polymer)
+
+## Demos / other
 
 - three.js viewer - https://github.com/kaosat-dev/polymer-threejs
 - Box, pixel.js, `<canvas>` = http://forresto.github.io/polymer-pixi-box2d/index.html
-- [Quetzal](https://github.com/JanMiksovsky/quetzal) - ui lib
-- [RTC.ico](https://github.com/bevry/interconnect/wiki/Polymer) - Web RTC lib
 - [PwrSlide](https://github.com/wvandaal/PwrSlide) - HTML5 slide deck that allows you to author slides with components
 - Mozilla [Appmaker](https://appmaker.mozillalabs.com/) - tool for building/sharing/forking mobile web apps without code or design experience
-- [noflo Polymer](https://github.com/noflo/noflo-polymer)
 - Firefox OS [gaia](https://github.com/mozilla-b2g/gaia)
 - Polymer Paper Rails - https://github.com/alchapone/polymer-paper-rails
 - Polymer Dashboard - https://github.com/bstavroulakis/polymer-dashboard
-- Strand - http://mediamath.github.io/strand/
 - Road to Polymer 0.8 dashboard - http://chuckh.github.io/road-to-polymer/
-- [ExpandJS](http://expandjs.com/) - modular library with 80+ custom elements and 350+ utility functions
-
-## Apps
-
-- HomeSlice - [iOS](https://itunes.apple.com/us/app/homeslice/id705613904), [Android](https://play.google.com/store/apps/details?id=com.homesliceapp)
-- SONETIN - [iOS](https://itunes.apple.com/WebObjects/MZStore.woa/wa/viewSoftware?id=954165045), [Android](https://play.google.com/store/apps/details?id=com.sonetin), [Mac](https://www.sonetin.com/en/#download)
