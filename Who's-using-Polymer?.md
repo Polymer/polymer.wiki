@@ -54,6 +54,7 @@ Some things (we're aware of) using Polymer:
 - Polymer Dashboard - https://github.com/bstavroulakis/polymer-dashboard
 - Strand - http://mediamath.github.io/strand/
 - Road to Polymer 0.8 dashboard - http://chuckh.github.io/road-to-polymer/
+- [ExpandJS](http://expandjs.com/) - modular library with 80+ custom elements and 350+ utility functions
 
 ## Apps
 
