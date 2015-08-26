@@ -46,7 +46,7 @@ Any person communicating in a disorderly manner, engaging in harassing or uncomf
 
 ### ANTI-HARASSMENT POLICY
 
-Google and the Polymer team is dedicated to supporting a harassment-free and inclusive community for everyone regardless of gender identity and expression, sexual orientation, differing abilities, neurodiversity, physical appearance, body size, ethnicity, nationality, age, religion, or other protected category. We do not tolerate harassment of community members in any form. Sexual language and imagery is not appropriate for any conference venue, including talks. Google and the Polymer team take these violations of our policy seriously and will respond appropriately. All community members must abide by our anti-harassment policy.
+Google and the Polymer team are dedicated to supporting a harassment-free and inclusive community for everyone regardless of gender identity and expression, sexual orientation, differing abilities, neurodiversity, physical appearance, body size, ethnicity, nationality, age, religion, or other protected category. We do not tolerate harassment of community members in any form. Sexual language and imagery is not appropriate for any conference venue, including talks. Google and the Polymer team take these violations of our policy seriously and will respond appropriately. All community members must abide by our anti-harassment policy.
 
 ### CONDUCT POLICY
 
