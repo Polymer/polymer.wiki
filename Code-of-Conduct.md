@@ -50,4 +50,4 @@ Google and the Polymer team are dedicated to supporting a harassment-free and in
 
 ### CONDUCT POLICY
 
-Google and the Polymer team reserves the right to remove or ban any person from a Polymer-supported community (and potentially all future Google-supported communities) at any time in its sole discretion. This includes but is not limited to community members behaving in a disorderly manner or failing to comply with the terms and conditions herein.
+Google and the Polymer team reserve the right to remove or ban any person from a Polymer-supported community (and potentially all future Google-supported communities) at any time in its sole discretion. This includes but is not limited to community members behaving in a disorderly manner or failing to comply with the terms and conditions herein.
