@@ -9,7 +9,7 @@ Treat everyone with respect. Participate while acknowledging that everyone deser
 
 Harassment is not tolerated, and you are empowered to politely engage when you or others are disrespected. Also, assume positive intent. The person making you feel uncomfortable may not be aware of what they are doing, and politely bringing their behavior to their attention is encouraged.
 
-## Practice saying "Yes and" to each other.
+### Practice saying "Yes and" to each other.
 
 Build on each other’s ideas. We all benefit when we create together.
 
