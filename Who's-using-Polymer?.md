@@ -2,25 +2,30 @@ Some things (we're aware of) using Polymer. Ping ebidel@ if you want to see your
 
 ## Google properties
 
-- [Google Patents](https://patents.google.com)
+- [Google Patents](https://patents.google.com)*
 - New [Google Music](https://play.google.com/music/listen)
-- [Google Santa Tracker 2015](santatracker.google.com)
+- [Google Santa Tracker 2014](santatracker.google.com)
 - [Google I/O 2015 web app](https://events.google.com/io2015/)
 - [Google Project Fi](https://fi.google.com/) - https://fi.google.com/
 - [Chrome experiments](https://www.chromeexperiments.com)
 - [Google I/O 2014 codelabs](https://io2014codelabs.appspot.com/static/index.html)
 - [Google Zeitgeist 3D Globe](http://zeitgeist-globe.appspot.com/)
 - Polymer's site: [polymer-project.org](http://www.polymer-project.org)
+- Polymer Summit site [www.polymer-project.org/summit](https://www.polymer-project.org/summit)*
+
+\* Polymer 1.0
 
 ## Chrome team
 
-- Chrome Feature Dashboard - [chromestatus.com](http://chromestatus.com)
+- Chrome Feature Dashboard - [chromestatus.com](http://chromestatus.com)*
 - [Chrome Performance Dashboard](https://chromeperf.appspot.com/report)
 - Dart reference docs - https://api.dartlang.org/apidocs/channels/stable/dartdoc-viewer/home
 - Chrome OS keyboard - [source](https://code.google.com/p/chromium/codesearch#chromium/src/ui/keyboard/resources/elements/&q=polymer%20keyboard&sq=package:chromium&type=cs)
 - Chrome OS audio player in the filemanager - [source](https://code.google.com/p/chromium/codesearch#chromium/src/chrome/browser/resources/file_manager/audio_player/&sq=package:chromium&type=cs)
 - [Chrome Dev Editor](https://chrome.google.com/webstore/detail/chrome-dev-editor-develop/pnoffddplpippgcfjdhbmhkofpnaalpg?hl=en)
 - WebRTC troubleshooting page - https://test.webrtc.org/
+
+\* Polymer 1.0
 
 ## Sites/companies
 
@@ -55,6 +60,7 @@ Some things (we're aware of) using Polymer. Ping ebidel@ if you want to see your
 
 ## Demos / other
 
+- PolyMail* - https://poly-mail.appspot.com/
 - three.js viewer - https://github.com/kaosat-dev/polymer-threejs
 - Box, pixel.js, `<canvas>` = http://forresto.github.io/polymer-pixi-box2d/index.html
 - [PwrSlide](https://github.com/wvandaal/PwrSlide) - HTML5 slide deck that allows you to author slides with components
@@ -63,3 +69,5 @@ Some things (we're aware of) using Polymer. Ping ebidel@ if you want to see your
 - Polymer Paper Rails - https://github.com/alchapone/polymer-paper-rails
 - Polymer Dashboard - https://github.com/bstavroulakis/polymer-dashboard
 - Road to Polymer 0.8 dashboard - http://chuckh.github.io/road-to-polymer/
+
+\* Polymer 1.0
