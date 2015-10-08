@@ -2,6 +2,7 @@ Some things (we're aware of) using Polymer. Ping ebidel@ if you want to see your
 
 ## Google properties
 
+- [Youtube Gaming](https://gaming.youtube.com)
 - [Google Patents](https://patents.google.com)*
 - New [Google Music](https://play.google.com/music/listen)
 - [Google Santa Tracker 2014](santatracker.google.com)
