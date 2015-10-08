@@ -3,7 +3,7 @@ Some things (we're aware of) using Polymer. Ping ebidel@ if you want to see your
 ## Google properties
 
 - [Youtube Gaming](https://gaming.youtube.com)
-- [Google Patents](https://patents.google.com)*
+- [Google Patents](https://patents.google.com)
 - New [Google Music](https://play.google.com/music/listen)
 - [Google Santa Tracker 2014](santatracker.google.com)
 - [Google I/O 2015 web app](https://events.google.com/io2015/)
@@ -14,7 +14,6 @@ Some things (we're aware of) using Polymer. Ping ebidel@ if you want to see your
 - Polymer's site: [polymer-project.org](http://www.polymer-project.org)
 - Polymer Summit site [www.polymer-project.org/summit](https://www.polymer-project.org/summit)*
 
-\* Polymer 1.0
 
 ## Chrome team
 
