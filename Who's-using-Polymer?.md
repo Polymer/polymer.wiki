@@ -42,6 +42,7 @@ Some things (we're aware of) using Polymer. Ping ebidel@ if you want to see your
 - [Divshot](https://divshot.com/)
 - News Corp
 - bitHound: Build remarkable software. [www.bithound.io](https://www.bithound.io)
+- http://braid.io/ - digital magazine
 
 ## Using the polyfills
 
