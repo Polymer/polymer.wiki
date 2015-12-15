@@ -13,7 +13,7 @@ Some things (we're aware of) using Polymer. Ping ebidel@ if you want to see your
 - [Google Zeitgeist 3D Globe](http://zeitgeist-globe.appspot.com/)
 - Polymer's site: [polymer-project.org](http://www.polymer-project.org)
 - Polymer Summit site [www.polymer-project.org/summit](https://www.polymer-project.org/summit)*
-
+- Star Wars Lightsaber Experience - https://lightsaber.withgoogle.com/
 
 ## Chrome team
 
