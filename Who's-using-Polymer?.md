@@ -24,6 +24,7 @@ Some things (we're aware of) using Polymer. Ping ebidel@ if you want to see your
 - Chrome OS audio player in the filemanager - [source](https://code.google.com/p/chromium/codesearch#chromium/src/chrome/browser/resources/file_manager/audio_player/&sq=package:chromium&type=cs)
 - [Chrome Dev Editor](https://chrome.google.com/webstore/detail/chrome-dev-editor-develop/pnoffddplpippgcfjdhbmhkofpnaalpg?hl=en)
 - WebRTC troubleshooting page - https://test.webrtc.org/
+- Chrome's PDF viewer
 
 \* Polymer 1.0
 
