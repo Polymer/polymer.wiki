@@ -46,6 +46,7 @@ Some things (we're aware of) using Polymer. Ping ebidel@ if you want to see your
 - bitHound: Build remarkable software. [www.bithound.io](https://www.bithound.io)
 - http://braid.io/ - digital magazine
 - https://emby.media/
+- Vaadin - https://vaadin.com/elements
 
 ## Using the polyfills
 
@@ -64,6 +65,7 @@ Some things (we're aware of) using Polymer. Ping ebidel@ if you want to see your
 
 ## Demos / other
 
+- Vaadin Expense manager* - https://demo.vaadin.com/expense-manager/
 - PolyMail* - https://poly-mail.appspot.com/
 - three.js viewer - https://github.com/kaosat-dev/polymer-threejs
 - Box, pixel.js, `<canvas>` = http://forresto.github.io/polymer-pixi-box2d/index.html
