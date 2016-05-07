@@ -2,31 +2,35 @@ Some things (we're aware of) using Polymer. Ping ebidel@ if you want to see your
 
 ## Google properties
 
-- [Youtube Gaming](https://gaming.youtube.com)
-- [Google Patents](https://patents.google.com)
-- New [Google Music](https://play.google.com/music/listen)
-- [Google Santa Tracker 2014](santatracker.google.com)
-- [Google I/O 2015 web app](https://events.google.com/io2015/)
-- [Google Project Fi](https://fi.google.com/) - https://fi.google.com/
-- [Chrome experiments](https://www.chromeexperiments.com)
-- [Google I/O 2014 codelabs](https://io2014codelabs.appspot.com/static/index.html)
-- [Google Zeitgeist 3D Globe](http://zeitgeist-globe.appspot.com/)
-- Polymer's site: [polymer-project.org](http://www.polymer-project.org)
-- Polymer Summit site [www.polymer-project.org/summit](https://www.polymer-project.org/summit)*
-- Star Wars Lightsaber Experience - https://lightsaber.withgoogle.com/
+- [Youtube Gaming](https://gaming.youtube.com)*
+- [Google Patents](https://patents.google.com)*
+- [Google Music](https://play.google.com/music/listen)
+- [Google Santa Tracker 2014/2015](santatracker.google.com)
+- [Google I/O 2015 web app](https://events.google.com/io2015/)*
+- [Google I/O 2016 web app](https://events.google.com/io2016/)
+- [Google Project Fi](https://fi.google.com/)*
+- [Chrome experiments](https://www.chromeexperiments.com)*
+- [Google Developer Codelabs](https://codelabs.developers.google.com)
+- [Google I/O 2014 codelabs](https://io2014codelabs.appspot.com/static/index.html)*
+- [Google Zeitgeist 3D Globe](http://zeitgeist-globe.appspot.com/)*
+- Polymer's site: [polymer-project.org](https://www.polymer-project.org)*
+- Polymer's Element Catalog: [elements.polymer-project.org](https://elements.polymer-project.org/)
+- Polymer Summit site [www.polymer-project.org/summit](https://www.polymer-project.org/summit)
+- Star Wars Lightsaber Experience - [lightsaber.withgoogle.com/](https://lightsaber.withgoogle.com/)
 
 ## Chrome team
 
-- Chrome Feature Dashboard - [chromestatus.com](http://chromestatus.com)*
-- [Chrome Performance Dashboard](https://chromeperf.appspot.com/report)
-- Dart reference docs - https://api.dartlang.org/apidocs/channels/stable/dartdoc-viewer/home
+- Chrome Feature Dashboard - [chromestatus.com](http://chromestatus.com)
+- [Chrome Performance Dashboard](https://chromeperf.appspot.com/report)*
+- Dart reference docs - https://api.dartlang.org/apidocs/channels/stable/dartdoc-viewer/home*
 - Chrome OS keyboard - [source](https://code.google.com/p/chromium/codesearch#chromium/src/ui/keyboard/resources/elements/&q=polymer%20keyboard&sq=package:chromium&type=cs)
 - Chrome OS audio player in the filemanager - [source](https://code.google.com/p/chromium/codesearch#chromium/src/chrome/browser/resources/file_manager/audio_player/&sq=package:chromium&type=cs)
-- [Chrome Dev Editor](https://chrome.google.com/webstore/detail/chrome-dev-editor-develop/pnoffddplpippgcfjdhbmhkofpnaalpg?hl=en)
+- [Chrome Dev Editor](https://chrome.google.com/webstore/detail/chrome-dev-editor-develop/pnoffddplpippgcfjdhbmhkofpnaalpg?hl=en)*
 - WebRTC troubleshooting page - https://test.webrtc.org/
 - Chrome's PDF viewer
+- Chrome's download page (chrome://downloads/)
 
-\* Polymer 1.0
+\* Polymer 0.5
 
 ## Sites/companies
 
