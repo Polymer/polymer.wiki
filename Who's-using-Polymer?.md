@@ -35,6 +35,7 @@ Some things (we're aware of) using Polymer. Ping ebidel@ if you want to see your
 ## Sites/companies
 
 - EA - http://www.ea.com/
+- Bloomberg - http://www.bloomberg.com/
 - Comcast - home.xfinity.com
 - Salesforce ([video](http://www.youtube.com/watch?v=8cduPbkLvbI&t=42m04s))
   - https://github.com/ForceDotComLabs/mobile-ui-elements/
