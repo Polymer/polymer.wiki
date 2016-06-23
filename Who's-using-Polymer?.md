@@ -6,7 +6,7 @@ Some things (we're aware of) using Polymer. Ping ebidel@ if you want to see your
 - [Youtube Gaming](https://gaming.youtube.com)
 - [Google Patents](https://patents.google.com)
 - [Google Music](https://play.google.com/music/listen)
-- [Google Santa Tracker 2014/2015](santatracker.google.com)
+- [Google Santa Tracker 2014 & 2015](santatracker.google.com)
 - [Google I/O 2015 web app](https://events.google.com/io2015/)*
 - [Google I/O 2016 web app](https://events.google.com/io2016/)
 - [Google Project Fi](https://fi.google.com/)*
