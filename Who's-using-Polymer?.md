@@ -2,6 +2,7 @@ Some things (we're aware of) using Polymer. Ping ebidel@ if you want to see your
 
 ## Google properties
 
+- Redesign of [Google Sites](https://sites.google.com/create)
 - [Youtube Gaming](https://gaming.youtube.com)
 - [Google Patents](https://patents.google.com)
 - [Google Music](https://play.google.com/music/listen)
@@ -34,6 +35,7 @@ Some things (we're aware of) using Polymer. Ping ebidel@ if you want to see your
 
 ## Sites/companies
 
+- ING
 - EA - http://www.ea.com/
 - Bloomberg - http://www.bloomberg.com/
 - Comcast - home.xfinity.com
