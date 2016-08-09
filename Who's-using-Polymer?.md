@@ -36,6 +36,7 @@ Some things (we're aware of) using Polymer. Ping ebidel@ if you want to see your
 ## Sites/companies
 
 - ING
+- USA Today - [Olympics](https://rio16.usatoday.com/olympics-rio-2016/schedule-results)
 - EA - http://www.ea.com/
 - Bloomberg - http://www.bloomberg.com/
 - Comcast - home.xfinity.com
