@@ -56,6 +56,8 @@ Some things (we're aware of) using Polymer. Ping ebidel@ if you want to see your
 - http://braid.io/ - digital magazine
 - https://emby.media/
 - Vaadin - https://vaadin.com/elements
+- https://www.battlefield.com/
+- https://new-console.ng.bluemix.net/
 
 ## Using the polyfills
 
