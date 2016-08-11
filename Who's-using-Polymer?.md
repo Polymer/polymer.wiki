@@ -40,6 +40,7 @@ Some things (we're aware of) using Polymer. Ping ebidel@ if you want to see your
 - EA - http://www.ea.com/
 - Bloomberg - http://www.bloomberg.com/
 - Comcast - home.xfinity.com
+- BBVA
 - Salesforce ([video](http://www.youtube.com/watch?v=8cduPbkLvbI&t=42m04s))
   - https://github.com/ForceDotComLabs/mobile-ui-elements/
 - Github: https://twitter.com/ebidel/status/464102546114506752
