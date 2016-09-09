@@ -62,6 +62,7 @@ Some things (we're aware of) using Polymer. Ping ebidel@ if you want to see your
 - Vaadin - https://vaadin.com/elements
 - https://www.battlefield.com/
 - https://new-console.ng.bluemix.net/
+- [Zeplin.io](https://zeplin.io/)
 
 ## Using the polyfills
 
