@@ -79,6 +79,7 @@ Some things (we're aware of) using Polymer. Ping ebidel@ if you want to see your
 - [ExpandJS](http://expandjs.com/) - modular library with 80+ custom elements and 350+ utility functions
 - [noflo Polymer](https://github.com/noflo/noflo-polymer)
 - [simpla.io](https://www.simpla.io/)
+- [ContactLab Pattern Library](ux.contactlab.com)
 
 ## Demos / other
 
