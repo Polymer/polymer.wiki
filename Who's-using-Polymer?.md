@@ -1,4 +1,4 @@
-Some things (we're aware of) using Polymer. Ping ebidel@ if you want to see your project listed here.
+Some things (we're aware of) using Polymer.
 
 ## Google properties
 
