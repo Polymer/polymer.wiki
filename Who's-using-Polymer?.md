@@ -35,6 +35,10 @@ Some things (we're aware of) using Polymer.
 
 ## Sites/companies
 
+Some below:
+
+- McDonald's - https://twitter.com/ajstacy06/status/857628546507968512
+- Coca-Cola
 - ING
 - Net-a-Porter - https://www.net-a-porter.com
 - GE Predix
