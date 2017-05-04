@@ -2,7 +2,9 @@ Some things (we're aware of) using Polymer.
 
 ## Google properties
 
-- Redesign of [Google Sites](https://sites.google.com/create)
+- [Youtube Web](https://www.youtube.com/new)
+- [Google Earth](https://earth.google.com/web/)
+- [Chrome UI](chrome://downloads/)
 - [Youtube Gaming](https://gaming.youtube.com)
 - [Google Patents](https://patents.google.com)
 - [Google Music](https://play.google.com/music/listen)
@@ -31,8 +33,6 @@ Some things (we're aware of) using Polymer.
 - Chrome's PDF viewer
 - Chrome's download page (chrome://downloads/)
 
-\* Polymer 0.5
-
 ## Sites/companies
 
 Some below:
@@ -47,9 +47,13 @@ Some below:
 - Bloomberg - http://www.bloomberg.com/
 - Comcast - home.xfinity.com
 - BBVA
+- [Dominos Pizza](https://dominosweddingregistry.com/)
 - Victoria's Secret
 - Salesforce ([video](http://www.youtube.com/watch?v=8cduPbkLvbI&t=42m04s))
   - https://github.com/ForceDotComLabs/mobile-ui-elements/
+- [wego](https://www.wego.com/)
+- [OlaCabs](https://www.olacabs.com/)
+- [Konga](https://kongax.konga.com/)
 - Github: https://twitter.com/ebidel/status/464102546114506752
 - Futurice: http://blog.futurice.com/how-we-use-polymer-to-make-sales-transparent ([demo](http://super-demo.herokuapp.com/))
 - Learn.Modern Developer: [Learn.Modern-Developer.com](https://learn.modern-developer.com/)
