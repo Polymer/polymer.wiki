@@ -68,7 +68,6 @@ Some below:
 - [Divshot](https://divshot.com/)
 - News Corp
 - bitHound: Build remarkable software. [www.bithound.io](https://www.bithound.io)
-- http://braid.io/ - digital magazine
 - https://emby.media/
 - Vaadin - https://vaadin.com/elements
 - https://www.battlefield.com/
